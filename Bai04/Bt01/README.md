@@ -105,7 +105,8 @@ Kiểm tra lần lượt các đường dẫn:
 
 **Hình 5: Trang liên hệ**
 
-![Liên hệ](images/lienhe.png)
+<img width="1301" height="813" alt="Screenshot 2026-12-05 091440" src="https://github.com/user-attachments/assets/339fea9b-0ae1-4870-aa07-e64db424dd83" />
+
 
 **Hình 6: Trang lỗi 404**
 
