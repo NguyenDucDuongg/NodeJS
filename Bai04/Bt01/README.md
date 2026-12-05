@@ -19,13 +19,16 @@ Giao diện được thiết kế bằng HTML và CSS, có menu điều hướng
 Bt01/
 │
 ├── app.js
+
 ├── package.json
+
 ├── package-lock.json
+
 ├── README.md
 ├── .gitignore
 │
 └── public/
     └── style.css
-3. Các bước thực hiện trên máy cá nhân
+4. Các bước thực hiện trên máy cá nhân
 Bước 1: Khởi tạo dự án Node.js
 Mở Terminal trong VS Code và di chuyển đến thư mục
