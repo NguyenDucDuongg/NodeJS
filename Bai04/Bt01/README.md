@@ -25,9 +25,13 @@ Bt01/
 ├── package-lock.json
 
 ├── README.md
+
 ├── .gitignore
+
 │
+
 └── public/
+
     └── style.css
 4. Các bước thực hiện trên máy cá nhân
 Bước 1: Khởi tạo dự án Node.js
