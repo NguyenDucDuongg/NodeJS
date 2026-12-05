@@ -88,20 +88,24 @@ Kiểm tra lần lượt các đường dẫn:
 
 **Hình 1: Giao diện trang chủ**
 
-![Trang chủ](images/trangchu.png)
+<img width="1318" height="884" alt="Screenshot 2026-12-05 091400" src="https://github.com/user-attachments/assets/d2c8be77-7822-445c-929c-5e673438fc98" />
+
 
 **Hình 2: Trang giới thiệu**
 
-![Giới thiệu](images/gioithieu.png)
+<img width="1318" height="862" alt="Screenshot 2026-12-05 091412" src="https://github.com/user-attachments/assets/1e17dd77-2a44-4285-ac44-770cff8f61f5" />
+
 
 **Hình 3: Trang kỹ năng**
 
-![Upl
+<img width="1323" height="835" alt="Screenshot 2026-12-05 091421" src="https://github.com/user-attachments/assets/ba625565-cd6e-408f-b08a-45240c5a9596" />
+
 
 
 **Hình 4: Trang sở thích**
 
-![Sở thích](images/sothich.png)
+<img width="1300" height="866" alt="Screenshot 2026-12-05 091430" src="https://github.com/user-attachments/assets/d5a55ffe-108e-4416-a79d-1e3df715a8a3" />
+
 
 **Hình 5: Trang liên hệ**
 
