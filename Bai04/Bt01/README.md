@@ -96,7 +96,8 @@ Kiểm tra lần lượt các đường dẫn:
 
 **Hình 3: Trang kỹ năng**
 
-![Kỹ năng](images/kynang.png)
+![Upl
+
 
 **Hình 4: Trang sở thích**
 
@@ -108,7 +109,8 @@ Kiểm tra lần lượt các đường dẫn:
 
 **Hình 6: Trang lỗi 404**
 
-![Lỗi 404](images/404.png)
+<img width="1321" height="792" alt="image" src="https://github.com/user-attachments/assets/1c519e68-ba8d-4fb5-8e43-edc394488f54" />
+
 
 ## 4. Khảo sát dịch vụ hosting miễn phí
 
