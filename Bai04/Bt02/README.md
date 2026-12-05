@@ -100,27 +100,33 @@ Chèn ảnh minh chứng:
 
 ### 6.1. Trang chủ
 
-![Trang chủ](images/trangchu.png)
+<img width="1361" height="866" alt="Screenshot 2026-12-05 094943" src="https://github.com/user-attachments/assets/ab880200-02ce-445f-a671-c0ec1163bf72" />
+
 
 ### 6.2. Danh sách sản phẩm
 
-![Danh sách sản phẩm](images/danhsach.png)
+<img width="1321" height="837" alt="Screenshot 2026-12-05 095000" src="https://github.com/user-attachments/assets/c5926ef3-0e50-4f02-8b66-cc385c80ce75" />
+
 
 ### 6.3. Chi tiết sản phẩm
 
-![Chi tiết sản phẩm](images/chitiet.png)
+<img width="1249" height="506" alt="Screenshot 2026-12-05 095013" src="https://github.com/user-attachments/assets/59be1849-9af4-41a1-a916-56b663f5284c" />
+
 
 ### 6.4. Tìm kiếm sản phẩm
 
-![Tìm kiếm sản phẩm](images/timkiem.png)
+<img width="993" height="673" alt="Screenshot 2026-12-05 095040" src="https://github.com/user-attachments/assets/e7845917-e1b0-4334-aa3c-5d56b6e8f5cc" />
+
 
 ### 6.5. Lọc sản phẩm theo giá
 
-![Lọc sản phẩm](images/locgia.png)
+<img width="1185" height="792" alt="Screenshot 2026-12-05 095159" src="https://github.com/user-attachments/assets/976b709c-1b2a-4986-89ca-4764f7604be2" />
+
 
 ### 6.6. Trang lỗi 404
 
-![Trang lỗi 404](images/error404.png)
+<img width="1202" height="677" alt="image" src="https://github.com/user-attachments/assets/7d1d4254-1dfd-45ae-a0c0-46a01256fb66" />
+
 
 ## 7. Nghiên cứu các dịch vụ hosting miễn phí
 
