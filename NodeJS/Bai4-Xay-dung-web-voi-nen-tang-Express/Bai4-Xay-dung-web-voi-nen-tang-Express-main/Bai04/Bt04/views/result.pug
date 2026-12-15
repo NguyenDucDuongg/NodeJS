@@ -1,0 +1,33 @@
+extends layout
+
+block content
+    section.card.result-card
+        .heading
+            span.icon 🏆
+            h1 Kết quả học tập
+            p Kết quả tính điểm của sinh viên
+
+        .student-name
+            span Họ và tên
+            h2= fullname
+
+        .scores
+            .score-item
+                span Thường xuyên (20%)
+                strong= tx
+            .score-item
+                span Giữa kỳ (30%)
+                strong= gk
+            .score-item
+                span Cuối kỳ (50%)
+                strong= ck
+
+        .average
+            span Điểm trung bình
+            h2= average
+
+        .rank
+            span Xếp loại học tập
+            h2= rank
+
+        a.btn(href="/") ← Tính lại

@@ -1,0 +1,17 @@
+{
+  "name": "bookmanager",
+  "version": "1.0.0",
+  "description": "Website quan ly thu vien sach",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0",
+    "pug": "^3.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}

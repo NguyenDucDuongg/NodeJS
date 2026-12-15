@@ -1,0 +1,21 @@
+
+doctype html
+html(lang="vi")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport" content="width=device-width, initial-scale=1.0")
+        title= title
+        link(rel="stylesheet" href="/style.css")
+    body
+        header.header
+            .nav
+                a.logo(href="/books") 📚 BookManager
+                nav
+                    a(href="/books") Danh sách sách
+                    a(href="/books/add") Thêm sách
+
+        main.container
+            block content
+
+        footer.footer
+            p © 2026 BookManager | Hệ thống quản lý thư viện

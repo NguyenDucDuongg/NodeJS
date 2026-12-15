@@ -1,0 +1,37 @@
+
+extends layout
+
+block content
+    .detail-card
+        a.back(href="/books") ← Quay lại danh sách
+
+        .detail-heading
+            span.book-icon 📖
+            h1= book.name
+            p Chi tiết thông tin sách
+
+        .detail-grid
+            .detail-item
+                span Mã sách
+                strong= book.code
+
+            .detail-item
+                span Tác giả
+                strong= book.author
+
+            .detail-item
+                span Thể loại
+                strong= book.category
+
+            .detail-item
+                span Năm xuất bản
+                strong= book.year
+
+            .detail-item
+                span Số lượng
+                strong= book.quantity + ' quyển'
+
+        .detail-actions
+            a.btn(href=`/books/edit/${book.id}`) Chỉnh sửa
+            form(action=`/books/delete/${book.id}` method="POST" onsubmit="return confirm('Bạn có chắc muốn xóa sách này?')")
+                button.btn-danger(type="submit") Xóa sách

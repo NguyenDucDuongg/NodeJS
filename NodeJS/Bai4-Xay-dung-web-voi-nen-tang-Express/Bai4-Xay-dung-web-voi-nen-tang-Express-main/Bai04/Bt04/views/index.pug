@@ -1,0 +1,35 @@
+
+extends layout
+
+block content
+    section.card
+        .heading
+            span.icon 🎓
+            h1 Tính điểm học tập
+            p Nhập thông tin và điểm số để xem kết quả học tập.
+
+        if error
+            .error= error
+
+        form(action="/calculate" method="POST")
+            .form-group
+                label(for="fullname") Họ và tên
+                input#fullname(type="text" name="fullname" placeholder="Nhập họ và tên..." required)
+
+            .form-group
+                label(for="regular") Điểm thường xuyên
+                input#regular(type="number" name="regular" min="0" max="10" step="0.1" placeholder="0 - 10" required)
+
+            .form-group
+                label(for="midterm") Điểm giữa kỳ
+                input#midterm(type="number" name="midterm" min="0" max="10" step="0.1" placeholder="0 - 10" required)
+
+            .form-group
+                label(for="final") Điểm cuối kỳ
+                input#final(type="number" name="final" min="0" max="10" step="0.1" placeholder="0 - 10" required)
+
+            .formula
+                strong Công thức tính:
+                p Thường xuyên (20%) + Giữa kỳ (30%) + Cuối kỳ (50%)
+
+            button.btn(type="submit") Tính điểm ngay →

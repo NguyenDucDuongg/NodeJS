@@ -1,0 +1,43 @@
+
+extends layout
+
+block content
+    .form-card
+        a.back(href="/books") ← Quay lại danh sách
+
+        .form-heading
+            span.book-icon 📚
+            h1= heading
+            p Vui lòng nhập đầy đủ thông tin sách.
+
+        if error
+            .error= error
+
+        form(action=action method="POST")
+            .form-grid
+                .form-group
+                    label(for="code") Mã sách
+                    input#code(type="text" name="code" value=book.code || '' placeholder="Ví dụ: S011" required)
+
+                .form-group
+                    label(for="name") Tên sách
+                    input#name(type="text" name="name" value=book.name || '' placeholder="Nhập tên sách" required)
+
+                .form-group
+                    label(for="author") Tác giả
+                    input#author(type="text" name="author" value=book.author || '' placeholder="Nhập tên tác giả" required)
+
+                .form-group
+                    label(for="category") Thể loại
+                    input#category(type="text" name="category" value=book.category || '' placeholder="Nhập thể loại" required)
+
+                .form-group
+                    label(for="year") Năm xuất bản
+                    input#year(type="number" name="year" value=book.year || '' min="1000" max=currentYear required)
+
+                .form-group
+                    label(for="quantity") Số lượng
+                    input#quantity(type="number" name="quantity" value=book.quantity === undefined ? '' : book.quantity min="0" step="1" required)
+
+            button.btn.btn-submit(type="submit") Lưu thông tin
+            a.cancel(href="/books") Hủy bỏ

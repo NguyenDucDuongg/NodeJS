@@ -1,0 +1,65 @@
+
+extends layout
+
+block content
+    .page-heading
+        div
+            h1 Quản lý thư viện
+            p Quản lý thông tin và số lượng sách trong thư viện.
+        a.btn(href="/books/add") + Thêm sách mới
+
+    .stats
+        .stat-card
+            span Tổng số đầu sách
+            h2= total
+        .stat-card
+            span Tổng số quyển sách
+            h2= books.reduce((sum, book) => sum + book.quantity, 0)
+        .stat-card
+            span Thể loại
+            h2= [...new Set(books.map(book => book.category))].length
+
+    .search-box
+        form(action="/books/search" method="GET")
+            input(type="text" name="keyword" placeholder="Tìm theo tên, mã sách, tác giả..." value=keyword)
+            button.btn(type="submit") Tìm kiếm
+            if keyword
+                a.reset(href="/books") Xóa tìm kiếm
+
+    .table-card
+        .table-heading
+            h2 Danh sách sách
+            span= `Có ${total} kết quả`
+
+        if books.length
+            .table-responsive
+                table
+                    thead
+                        tr
+                            th Mã sách
+                            th Tên sách
+                            th Tác giả
+                            th Thể loại
+                            th Năm XB
+                            th Số lượng
+                            th Thao tác
+                    tbody
+                        each book in books
+                            tr
+                                td.code= book.code
+                                td.book-name= book.name
+                                td= book.author
+                                td
+                                    span.category= book.category
+                                td= book.year
+                                td= book.quantity
+                                td.actions
+                                    a.view(href=`/books/${book.id}` title="Chi tiết") Xem
+                                    a.edit(href=`/books/edit/${book.id}` title="Sửa") Sửa
+                                    form(action=`/books/delete/${book.id}` method="POST" onsubmit="return confirm('Bạn có chắc muốn xóa sách này?')")
+                                        button.delete(type="submit") Xóa
+        else
+            .empty
+                h3 Không tìm thấy sách
+                p Hãy thử từ khóa khác hoặc thêm sách mới.
+                a.btn(href="/books/add") Thêm sách
